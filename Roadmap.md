@@ -1,7 +1,9 @@
 ## To be done
-US-5: Start with some html.  
+US-6: Start with database.  
 
 ## Done
+US-5: Start with some html.  
+
 US-4: Get statuses of several websites. Choose 3 websites. Create a dict where keys are urls and values are statuses. Every time user updates the root page, go through dict, get statuses of websites and update dict values with them. Return the table with urls and statuses.  
 
 US-3: Add check to the status code. If it is ok return '<url> status: OK'. If not - '<url> status: NOT OK'.  
