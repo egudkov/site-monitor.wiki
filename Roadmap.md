@@ -2,7 +2,7 @@
 US-9: TBD
 
 ## Done
-US-8: US-8: Added 'add_website' and 'show_websites' functions, html, css.  
+US-8: Added 'add_website' and 'show_websites' functions, html, css.  
 
 US-7: Add init_db function.  
 
