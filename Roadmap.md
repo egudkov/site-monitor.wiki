@@ -1,7 +1,13 @@
 ## To be done
-US-9: TBD
+Add ZeroMQ.  
+
+Add Celery.  
+
+US-10: Add separate function for editing db.  
 
 ## Done
+US-9: Check statuses and update them in db.  
+
 US-8: Added 'add_website' and 'show_websites' functions, html, css.  
 
 US-7: Add init_db function.  
